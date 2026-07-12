@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Muhammed Nihal O.N - Full Stack Developer Portfolio. Experienced in C#, PHP, Angular, ASP.NET. Building scalable web applications.">
+    <meta name="keywords" content="Full Stack Developer, Web Developer, PHP, C#, Angular, ASP.NET, Portfolio">
+    <meta name="author" content="Muhammed Nihal O.N">
+    <title>Muhammed Nihal O.N | Full Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Ambient Background -->
+    <div class="ambient-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>Nihal<span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link nav-link-cta">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-greeting" data-animate="fade-up">Hello, I'm</p>
+                <h1 class="hero-name" data-animate="fade-up" data-delay="100">
+                    Muhammed Nihal
+                    <span class="hero-name-accent">O.N</span>
+                </h1>
+                <div class="hero-title-wrapper" data-animate="fade-up" data-delay="200">
+                    <span class="hero-title-line"></span>
+                    <p class="hero-title">Full Stack Developer</p>
+                    <span class="hero-title-line"></span>
+                </div>
+                <p class="hero-description" data-animate="fade-up" data-delay="300">
+                    Crafting scalable web applications with clean code and intuitive interfaces. 
+                    Passionate about turning complex problems into elegant digital solutions.
+                </p>
+                <div class="hero-cta" data-animate="fade-up" data-delay="400">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View My Work</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <span>Get In Touch</span>
+                    </a>
+                </div>
+                <div class="hero-socials" data-animate="fade-up" data-delay="500">
+                    <a href="https://github.com/INGROZO" target="_blank" class="social-link" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="mailto:nihal8547@gmail.com" class="social-link" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="tel:+919037506983" class="social-link" aria-label="Phone">
+                        <i class="fas fa-phone"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual" data-animate="fade-left" data-delay="300">
+                <div class="code-window">
+                    <div class="code-window-header">
+                        <div class="code-dot code-dot-red"></div>
+                        <div class="code-dot code-dot-yellow"></div>
+                        <div class="code-dot code-dot-green"></div>
+                        <span class="code-window-title">developer.js</span>
+                    </div>
+                    <div class="code-window-body">
+                        <pre><code><span class="code-keyword">const</span> <span class="code-variable">developer</span> = {
+  <span class="code-property">name</span>: <span class="code-string">"Muhammed Nihal"</span>,
+  <span class="code-property">role</span>: <span class="code-string">"Full Stack Dev"</span>,
+  <span class="code-property">skills</span>: [
+    <span class="code-string">"C#"</span>, <span class="code-string">"PHP"</span>, 
+    <span class="code-string">"Angular"</span>, <span class="code-string">"ASP.NET"</span>
+  ],
+  <span class="code-property">passion</span>: <span class="code-string">"Building things"</span>,
+  <span class="code-property">available</span>: <span class="code-boolean">true</span>
+};</code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">01. About Me</span>
+                <h2 class="section-title">Who I Am</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text" data-animate="fade-right">
+                    <p>
+                        I'm a <strong>motivated and detail-oriented Full Stack Developer</strong> with a strong foundation 
+                        in object-oriented programming and web development. Currently pursuing my Integrated MCA from 
+                        De Paul Institute of Science and Technology.
+                    </p>
+                    <p>
+                        Experienced in building <strong>scalable applications</strong> utilizing C#, PHP, and modern frontend 
+                        frameworks like Angular. I have a proven ability to design robust database schemas and intuitive user 
+                        interfaces that deliver exceptional user experiences.
+                    </p>
+                    <p>
+                        I'm passionate about leveraging technical expertise and hands-on project experience to build 
+                        efficient software solutions in dynamic development environments. Always eager to learn new 
+                        technologies and tackle complex challenges.
+                    </p>
+                </div>
+                <div class="about-stats" data-animate="fade-left">
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-code"></i></div>
+                        <div class="stat-number" data-count="5">0</div>
+                        <div class="stat-label">Languages</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-layer-group"></i></div>
+                        <div class="stat-number" data-count="3">0</div>
+                        <div class="stat-label">Frameworks</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-project-diagram"></i></div>
+                        <div class="stat-number" data-count="2">0</div>
+                        <div class="stat-label">Projects</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-building"></i></div>
+                        <div class="stat-number" data-count="1">0</div>
+                        <div class="stat-label">Internship</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section section-alt" id="skills">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">02. Skills</span>
+                <h2 class="section-title">Technical Arsenal</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category" data-animate="fade-up" data-delay="0">
+                    <div class="skill-category-header">
+                        <div class="skill-category-icon"><i class="fas fa-terminal"></i></div>
+                        <h3>Languages</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">C#</span>
+                        <span class="skill-tag">PHP</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">C</span>
+                    </div>
+                </div>
+                <div class="skill-category" data-animate="fade-up" data-delay="100">
+                    <div class="skill-category-header">
+                        <div class="skill-category-icon"><i class="fas fa-cubes"></i></div>
+                        <h3>Frameworks & Libraries</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">ASP.NET</span>
+                        <span class="skill-tag">Angular</span>
+                        <span class="skill-tag">Bootstrap</span>
+                    </div>
+                </div>
+                <div class="skill-category" data-animate="fade-up" data-delay="200">
+                    <div class="skill-category-header">
+                        <div class="skill-category-icon"><i class="fas fa-database"></i></div>
+                        <h3>Databases</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">SQL Server</span>
+                        <span class="skill-tag">MySQL</span>
+                    </div>
+                </div>
+                <div class="skill-category" data-animate="fade-up" data-delay="300">
+                    <div class="skill-category-header">
+                        <div class="skill-category-icon"><i class="fas fa-tools"></i></div>
+                        <h3>Tools & Platforms</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">GitHub</span>
+                        <span class="skill-tag">VS Code</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section" id="experience">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">03. Experience</span>
+                <h2 class="section-title">Where I've Worked</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item" data-animate="fade-up">
+                    <div class="timeline-marker">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-line"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3 class="timeline-role">Software Engineering Intern</h3>
+                                <p class="timeline-company">
+                                    <i class="fas fa-building"></i> Nest Digital
+                                </p>
+                            </div>
+                            <span class="timeline-date">
+                                <i class="fas fa-calendar-alt"></i> Mar 2026 – Apr 2026
+                            </span>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>
+                                <i class="fas fa-chevron-right"></i>
+                                Developed and optimized responsive web interfaces leveraging Angular and Bootstrap frameworks.
+                            </li>
+                            <li>
+                                <i class="fas fa-chevron-right"></i>
+                                Collaborated with the development team to integrate dynamic UI components and enhance application usability.
+                            </li>
+                            <li>
+                                <i class="fas fa-chevron-right"></i>
+                                Gained practical experience in frontend architecture and applied version control best practices for collaborative coding.
+                            </li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="timeline-tag">Angular</span>
+                            <span class="timeline-tag">Bootstrap</span>
+                            <span class="timeline-tag">Git</span>
+                            <span class="timeline-tag">Frontend</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section section-alt" id="projects">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">04. Projects</span>
+                <h2 class="section-title">What I've Built</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card" data-animate="fade-up" data-delay="0">
+                    <div class="project-card-glow"></div>
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/INGROZO" target="_blank" class="project-link-icon" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">B2B E-Commerce Platform</h3>
+                    <span class="project-role">Full Stack Developer</span>
+                    <p class="project-description">
+                        A scalable bulk purchasing platform connecting small and medium-scale vendors with robust 
+                        inventory management, authentication, and secure transaction processing.
+                    </p>
+                    <ul class="project-features">
+                        <li><i class="fas fa-check"></i> Scalable backend architecture for high-volume data</li>
+                        <li><i class="fas fa-check"></i> Robust MySQL database schemas</li>
+                        <li><i class="fas fa-check"></i> Secure transaction processing</li>
+                    </ul>
+                    <div class="project-tech">
+                        <span>PHP</span>
+                        <span>MySQL</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card" data-animate="fade-up" data-delay="150">
+                    <div class="project-card-glow"></div>
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-car"></i>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/INGROZO" target="_blank" class="project-link-icon" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Car Wash Center Booking</h3>
+                    <span class="project-role">Backend Developer</span>
+                    <p class="project-description">
+                        A web application facilitating seamless booking of car wash slots at nearby centers with 
+                        RESTful architecture and structured database management.
+                    </p>
+                    <ul class="project-features">
+                        <li><i class="fas fa-check"></i> RESTful API architecture</li>
+                        <li><i class="fas fa-check"></i> Appointment & service management</li>
+                        <li><i class="fas fa-check"></i> Center location integration</li>
+                    </ul>
+                    <div class="project-tech">
+                        <span>ASP.NET</span>
+                        <span>C#</span>
+                        <span>SQL Server</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section" id="education">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">05. Education</span>
+                <h2 class="section-title">Academic Background</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="education-card" data-animate="fade-up">
+                <div class="education-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <div class="education-content">
+                    <h3 class="education-degree">Integrated MCA</h3>
+                    <p class="education-field">Master of Computer Applications</p>
+                    <p class="education-school">
+                        <i class="fas fa-university"></i>
+                        De Paul Institute of Science and Technology (DIST)
+                    </p>
+                    <p class="education-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Angamaly, Kerala
+                    </p>
+                    <span class="education-year">
+                        <i class="fas fa-calendar-alt"></i>
+                        Expected Graduation: 2027
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">06. Contact</span>
+                <h2 class="section-title">Let's Work Together</h2>
+                <div class="section-line"></div>
+                <p class="section-subtitle">
+                    I'm currently looking for new opportunities. Whether you have a question 
+                    or just want to say hi, feel free to reach out!
+                </p>
+            </div>
+            <div class="contact-grid" data-animate="fade-up">
+                <a href="mailto:nihal8547@gmail.com" class="contact-card" id="contact-email">
+                    <div class="contact-card-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email</h3>
+                    <p>nihal8547@gmail.com</p>
+                </a>
+                <a href="tel:+919037506983" class="contact-card" id="contact-phone">
+                    <div class="contact-card-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3>Phone</h3>
+                    <p>+91 9037506983</p>
+                </a>
+                <a href="https://github.com/INGROZO" target="_blank" class="contact-card" id="contact-github">
+                    <div class="contact-card-icon">
+                        <i class="fab fa-github"></i>
+                    </div>
+                    <h3>GitHub</h3>
+                    <p>github.com/INGROZO</p>
+                </a>
+                <div class="contact-card" id="contact-location">
+                    <div class="contact-card-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Location</h3>
+                    <p>Ernakulam, Kerala</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">
+                    Designed & Built by <strong>Muhammed Nihal O.N</strong>
+                </p>
+                <div class="footer-socials">
+                    <a href="https://github.com/INGROZO" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="mailto:nihal8547@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+                <p class="footer-copyright">&copy; 2026 All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
